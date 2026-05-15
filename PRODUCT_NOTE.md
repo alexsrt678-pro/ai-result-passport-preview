@@ -1,6 +1,6 @@
-# Product Note
+# AI Result Passport — Product Note
 
-Mini Operator is a public preview of an operator layer for AI agents and AI-generated results.
+AI Result Passport is a public preview of a lightweight control layer for AI-generated results.
 
 This preview is not the full internal system. It is a clean public explanation of the visible product idea:
 - AI output should be classified.
