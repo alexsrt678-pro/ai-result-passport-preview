@@ -1,6 +1,6 @@
-# Demo Cases
+# AI Result Passport — Demo Cases
 
-These cases describe the public behavior of Mini Operator. They are written for external reviewers and focus on the visible result format.
+These cases describe the public behavior of AI Result Passport. They are written for external reviewers and focus on the visible result format: object, passed checks, review needs, status, and next step.
 
 ## Case 1 - AI Agent For Incoming Customer Requests
 
