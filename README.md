@@ -1,8 +1,10 @@
-# Mini Operator Public Preview
+# AI Result Passport — Public Preview
 
-Mini Operator is a public preview of an operator layer for AI agents and AI-generated results.
+AI Result Passport is a public preview of a lightweight control layer for AI-generated results.
 
-It shows a simple idea: an AI result should not only exist as text. It should also have a clear public passport that explains what the result is, what passed, what still needs control, what status it has, and what should happen next.
+It shows a simple idea: an AI-generated result should not only exist as text. It should also have a public passport that explains what the result is, what passed, what still needs review, what status it has, and what should happen next.
+
+Note: the demo interface may still show the working label “Mini Operator MVP”. The external concept demonstrated here is AI Result Passport.
 
 ## 1. Problem
 
