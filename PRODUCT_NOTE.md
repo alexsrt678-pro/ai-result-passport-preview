@@ -3,7 +3,6 @@
 Mini Operator is a public preview of an operator layer for AI agents and AI-generated results.
 
 This preview is not the full internal system. It is a clean public explanation of the visible product idea:
-
 - AI output should be classified.
 - AI output should receive a public status.
 - AI output should have a clear next step.
