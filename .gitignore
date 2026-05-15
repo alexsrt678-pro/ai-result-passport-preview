@@ -1,0 +1,16 @@
+.env
+__pycache__/
+pycache/
+*.pyc
+*.bak
+*.working
+runs_log.jsonl
+checkpoints.jsonl
+saved.txt
+.replit-artifact/
+
+# Keep the public preview docs-only unless a separate sanitized demo app is added.
+app.py
+operator_core/
+scripts/
+tests/
